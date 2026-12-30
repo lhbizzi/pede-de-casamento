@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500" role="img" aria-label="Ilustração do presente 28">
+  <defs>
+    <radialGradient id="paperBg_28" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#FCFBF8"/>
+      <stop offset="70%" stop-color="#F7F4EE"/>
+      <stop offset="100%" stop-color="#EFECE3"/>
+    </radialGradient>
+    <radialGradient id="washA_28" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F3EAE0" stop-opacity="0.62"/>
+      <stop offset="65%" stop-color="#F3EAE0" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#F3EAE0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="washB_28" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E5ECDF" stop-opacity="0.58"/>
+      <stop offset="65%" stop-color="#E5ECDF" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#E5ECDF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="paperGrain_28" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.55  0 0 0 0 0.48  0 0 0 0 0.40  0 0 0 0.045 0"/>
+    </filter>
+    <filter id="softShadow_28" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#5C493E" flood-opacity="0.14"/>
+    </filter>
+    <linearGradient id="terracotta_28" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CC937C"/>
+      <stop offset="55%" stop-color="#B37D68"/>
+      <stop offset="100%" stop-color="#92604E"/>
+    </linearGradient>
+    <linearGradient id="sage_28" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BA882"/>
+      <stop offset="55%" stop-color="#7C8966"/>
+      <stop offset="100%" stop-color="#606B4E"/>
+    </linearGradient>
+    <linearGradient id="cream_28" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="60%" stop-color="#F2EAE0"/>
+      <stop offset="100%" stop-color="#DFD3C3"/>
+    </linearGradient>
+    <linearGradient id="wood_28" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CCA278"/>
+      <stop offset="55%" stop-color="#A87A51"/>
+      <stop offset="100%" stop-color="#7E5736"/>
+    </linearGradient>
+    <linearGradient id="steel_28" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F1F3F4"/>
+      <stop offset="45%" stop-color="#C9CFD3"/>
+      <stop offset="80%" stop-color="#9BA3A9"/>
+      <stop offset="100%" stop-color="#7B8389"/>
+    </linearGradient>
+    <linearGradient id="charcoal_28" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#696868"/>
+      <stop offset="55%" stop-color="#474647"/>
+      <stop offset="100%" stop-color="#2E2D2E"/>
+    </linearGradient>
+    <linearGradient id="gold_28" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2DA9C"/>
+      <stop offset="50%" stop-color="#D4AE60"/>
+      <stop offset="100%" stop-color="#A8823B"/>
+    </linearGradient>
+    <linearGradient id="blush_28" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2CEC7"/>
+      <stop offset="55%" stop-color="#DFABA2"/>
+      <stop offset="100%" stop-color="#C3877D"/>
+    </linearGradient>
+    <linearGradient id="glass_28" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.82"/>
+      <stop offset="45%" stop-color="#DCEAEF" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#B5CED8" stop-opacity="0.62"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Textured watercolor paper base -->
+  <rect width="500" height="500" fill="url(#paperBg_28)"/>
+  <ellipse cx="220" cy="235" rx="185" ry="155" fill="url(#washA_28)"/>
+  <ellipse cx="295" cy="275" rx="170" ry="145" fill="url(#washB_28)"/>
+  
+    <!-- Delicate botanical olive sprigs framing the composition -->
+    <g opacity="0.72" transform="translate(56, 368) rotate(-28)">
+      <path d="M0 0 Q18 -26 42 -58" stroke="#6E7B58" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <ellipse cx="10" cy="-18" rx="10" ry="4.5" transform="rotate(-35 10 -18)" fill="#8B9972"/>
+      <ellipse cx="26" cy="-24" rx="10" ry="4.5" transform="rotate(25 26 -24)" fill="#7A8963"/>
+      <ellipse cx="22" cy="-42" rx="9" ry="4" transform="rotate(-30 22 -42)" fill="#9BA884"/>
+      <ellipse cx="38" cy="-46" rx="9" ry="4" transform="rotate(20 38 -46)" fill="#8B9972"/>
+      <ellipse cx="44" cy="-62" rx="8" ry="3.6" transform="rotate(-12 44 -62)" fill="#A5B28E"/>
+    </g>
+    <g opacity="0.68" transform="translate(444, 128) rotate(148)">
+      <path d="M0 0 Q16 -24 38 -52" stroke="#6E7B58" stroke-width="1.9" fill="none" stroke-linecap="round"/>
+      <ellipse cx="9" cy="-16" rx="9.5" ry="4.2" transform="rotate(-35 9 -16)" fill="#8B9972"/>
+      <ellipse cx="24" cy="-22" rx="9.5" ry="4.2" transform="rotate(25 24 -22)" fill="#7A8963"/>
+      <ellipse cx="20" cy="-38" rx="8.5" ry="3.8" transform="rotate(-30 20 -38)" fill="#9BA884"/>
+      <ellipse cx="35" cy="-42" rx="8.5" ry="3.8" transform="rotate(20 35 -42)" fill="#8B9972"/>
+      <ellipse cx="40" cy="-56" rx="7.5" ry="3.4" transform="rotate(-10 40 -56)" fill="#A5B28E"/>
+    </g>
+    <g opacity="0.38" fill="#C79E88">
+      <circle cx="102" cy="96" r="3.2"/>
+      <circle cx="114" cy="84" r="1.8"/>
+      <circle cx="404" cy="396" r="3.6"/>
+      <circle cx="388" cy="408" r="2"/>
+      <circle cx="422" cy="384" r="1.6"/>
+      <circle cx="88" cy="402" r="2.2"/>
+    </g>
+
+  <!-- Ground wash shadow -->
+  <ellipse cx="250" cy="392" rx="132" ry="20" fill="#B7A896" opacity="0.22"/>
+
+  <!-- Main illustration -->
+  <g filter="url(#softShadow_28)">
+    
+    <!-- Five-star hotel bedding: folded stack of crisp cotton sheets, plump pillows, olive sprig -->
+    <!-- Plump hotel pillows stacked behind -->
+    <rect x="128" y="138" width="244" height="74" rx="28" fill="#FFFDF9" stroke="#ABA093" stroke-width="2.5"/>
+    <rect x="142" y="150" width="216" height="50" rx="20" fill="none" stroke="#E0D5C8" stroke-width="1.8"/>
+    <rect x="114" y="176" width="272" height="76" rx="28" fill="url(#cream_28)" stroke="#9E8F80" stroke-width="2.5"/>
+    <path d="M138 196 Q250 184 362 196" stroke="#FFFFFF" stroke-width="4" fill="none" opacity="0.7"/>
+
+    <!-- Folded hotel sheet layers -->
+    <rect x="108" y="246" width="284" height="44" rx="14" fill="#FFFDF9" stroke="#A69788" stroke-width="2.4"/>
+    <rect x="102" y="290" width="296" height="44" rx="14" fill="#EFE7DB" stroke="#9C8D7E" stroke-width="2.4"/>
+    <rect x="108" y="334" width="284" height="42" rx="14" fill="#E3D4C5" stroke="#8F7E6F" stroke-width="2.4"/>
+
+    <!-- Sage satin ribbon tying the stack -->
+    <rect x="234" y="246" width="32" height="130" fill="url(#sage_28)" opacity="0.88"/>
+    <path d="M250 246 C220 220, 202 238, 224 252 C236 258, 244 250, 250 246 Z" fill="url(#sage_28)" stroke="#556143" stroke-width="2"/>
+    <path d="M250 246 C280 220, 298 238, 276 252 C264 258, 256 250, 250 246 Z" fill="url(#sage_28)" stroke="#556143" stroke-width="2"/>
+    <circle cx="250" cy="246" r="8" fill="#6D7A58" stroke="#4D583C" stroke-width="2"/>
+
+    <!-- Five subtle golden stars above -->
+    <g fill="#D4AE60">
+      <circle cx="198" cy="116" r="4"/>
+      <circle cx="224" cy="108" r="5"/>
+      <circle cx="250" cy="104" r="6"/>
+      <circle cx="276" cy="108" r="5"/>
+      <circle cx="302" cy="116" r="4"/>
+    </g>
+  
+  </g>
+
+  <!-- Subtle paper texture overlay -->
+  <rect width="500" height="500" filter="url(#paperGrain_28)" pointer-events="none"/>
+</svg>

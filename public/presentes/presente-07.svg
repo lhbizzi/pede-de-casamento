@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500" role="img" aria-label="Ilustração do presente 07">
+  <defs>
+    <radialGradient id="paperBg_07" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#FCFBF8"/>
+      <stop offset="70%" stop-color="#F7F4EE"/>
+      <stop offset="100%" stop-color="#EFECE3"/>
+    </radialGradient>
+    <radialGradient id="washA_07" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F2DDD5" stop-opacity="0.62"/>
+      <stop offset="65%" stop-color="#F2DDD5" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#F2DDD5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="washB_07" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E3E7D8" stop-opacity="0.58"/>
+      <stop offset="65%" stop-color="#E3E7D8" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#E3E7D8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="paperGrain_07" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.55  0 0 0 0 0.48  0 0 0 0 0.40  0 0 0 0.045 0"/>
+    </filter>
+    <filter id="softShadow_07" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#5C493E" flood-opacity="0.14"/>
+    </filter>
+    <linearGradient id="terracotta_07" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CC937C"/>
+      <stop offset="55%" stop-color="#B37D68"/>
+      <stop offset="100%" stop-color="#92604E"/>
+    </linearGradient>
+    <linearGradient id="sage_07" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BA882"/>
+      <stop offset="55%" stop-color="#7C8966"/>
+      <stop offset="100%" stop-color="#606B4E"/>
+    </linearGradient>
+    <linearGradient id="cream_07" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="60%" stop-color="#F2EAE0"/>
+      <stop offset="100%" stop-color="#DFD3C3"/>
+    </linearGradient>
+    <linearGradient id="wood_07" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CCA278"/>
+      <stop offset="55%" stop-color="#A87A51"/>
+      <stop offset="100%" stop-color="#7E5736"/>
+    </linearGradient>
+    <linearGradient id="steel_07" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F1F3F4"/>
+      <stop offset="45%" stop-color="#C9CFD3"/>
+      <stop offset="80%" stop-color="#9BA3A9"/>
+      <stop offset="100%" stop-color="#7B8389"/>
+    </linearGradient>
+    <linearGradient id="charcoal_07" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#696868"/>
+      <stop offset="55%" stop-color="#474647"/>
+      <stop offset="100%" stop-color="#2E2D2E"/>
+    </linearGradient>
+    <linearGradient id="gold_07" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2DA9C"/>
+      <stop offset="50%" stop-color="#D4AE60"/>
+      <stop offset="100%" stop-color="#A8823B"/>
+    </linearGradient>
+    <linearGradient id="blush_07" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2CEC7"/>
+      <stop offset="55%" stop-color="#DFABA2"/>
+      <stop offset="100%" stop-color="#C3877D"/>
+    </linearGradient>
+    <linearGradient id="glass_07" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.82"/>
+      <stop offset="45%" stop-color="#DCEAEF" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#B5CED8" stop-opacity="0.62"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Textured watercolor paper base -->
+  <rect width="500" height="500" fill="url(#paperBg_07)"/>
+  <ellipse cx="220" cy="235" rx="185" ry="155" fill="url(#washA_07)"/>
+  <ellipse cx="295" cy="275" rx="170" ry="145" fill="url(#washB_07)"/>
+  
+    <!-- Delicate botanical olive sprigs framing the composition -->
+    <g opacity="0.72" transform="translate(56, 368) rotate(-28)">
+      <path d="M0 0 Q18 -26 42 -58" stroke="#6E7B58" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <ellipse cx="10" cy="-18" rx="10" ry="4.5" transform="rotate(-35 10 -18)" fill="#8B9972"/>
+      <ellipse cx="26" cy="-24" rx="10" ry="4.5" transform="rotate(25 26 -24)" fill="#7A8963"/>
+      <ellipse cx="22" cy="-42" rx="9" ry="4" transform="rotate(-30 22 -42)" fill="#9BA884"/>
+      <ellipse cx="38" cy="-46" rx="9" ry="4" transform="rotate(20 38 -46)" fill="#8B9972"/>
+      <ellipse cx="44" cy="-62" rx="8" ry="3.6" transform="rotate(-12 44 -62)" fill="#A5B28E"/>
+    </g>
+    <g opacity="0.68" transform="translate(444, 128) rotate(148)">
+      <path d="M0 0 Q16 -24 38 -52" stroke="#6E7B58" stroke-width="1.9" fill="none" stroke-linecap="round"/>
+      <ellipse cx="9" cy="-16" rx="9.5" ry="4.2" transform="rotate(-35 9 -16)" fill="#8B9972"/>
+      <ellipse cx="24" cy="-22" rx="9.5" ry="4.2" transform="rotate(25 24 -22)" fill="#7A8963"/>
+      <ellipse cx="20" cy="-38" rx="8.5" ry="3.8" transform="rotate(-30 20 -38)" fill="#9BA884"/>
+      <ellipse cx="35" cy="-42" rx="8.5" ry="3.8" transform="rotate(20 35 -42)" fill="#8B9972"/>
+      <ellipse cx="40" cy="-56" rx="7.5" ry="3.4" transform="rotate(-10 40 -56)" fill="#A5B28E"/>
+    </g>
+    <g opacity="0.38" fill="#C79E88">
+      <circle cx="102" cy="96" r="3.2"/>
+      <circle cx="114" cy="84" r="1.8"/>
+      <circle cx="404" cy="396" r="3.6"/>
+      <circle cx="388" cy="408" r="2"/>
+      <circle cx="422" cy="384" r="1.6"/>
+      <circle cx="88" cy="402" r="2.2"/>
+    </g>
+
+  <!-- Ground wash shadow -->
+  <ellipse cx="250" cy="392" rx="132" ry="20" fill="#B7A896" opacity="0.22"/>
+
+  <!-- Main illustration -->
+  <g filter="url(#softShadow_07)">
+    
+    <!-- Brazilian barbecue: wooden board, grilled picanha slices, skewers, coarse salt, chilled beer glass -->
+    <!-- Rustic wooden cutting board -->
+    <rect x="88" y="226" width="234" height="146" rx="22" fill="url(#wood_07)" stroke="#634227" stroke-width="3"/>
+    <rect x="102" y="240" width="206" height="118" rx="14" fill="none" stroke="#D6AF86" stroke-width="2" opacity="0.6"/>
+    <circle cx="110" cy="299" r="8" fill="#F5F0E6" stroke="#634227" stroke-width="2"/>
+
+    <!-- Sliced juicy grilled steak / picanha -->
+    <g transform="translate(132, 256)">
+      <path d="M12 42 C10 14, 48 2, 108 6 C144 10, 162 28, 158 54 C154 78, 114 88, 60 84 C26 82, 14 66, 12 42 Z"
+        fill="#8A4432" stroke="#53251A" stroke-width="2.8"/>
+      <!-- Fat cap -->
+      <path d="M18 22 C44 4, 116 4, 148 24 C138 30, 52 22, 18 22 Z" fill="#F2DEC1"/>
+      <!-- Grill marks -->
+      <line x1="44" y1="24" x2="62" y2="78" stroke="#4D2318" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+      <line x1="76" y1="20" x2="94" y2="80" stroke="#4D2318" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+      <line x1="108" y1="22" x2="124" y2="74" stroke="#4D2318" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+      <!-- Rosemary sprig -->
+      <path d="M62 56 Q96 42 132 48" stroke="#586B43" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <ellipse cx="82" cy="46" rx="7" ry="3" transform="rotate(-30 82 46)" fill="#7A8F60"/>
+      <ellipse cx="102" cy="44" rx="7" ry="3" transform="rotate(-20 102 44)" fill="#7A8F60"/>
+      <ellipse cx="118" cy="52" rx="7" ry="3" transform="rotate(20 118 52)" fill="#6C8054"/>
+    </g>
+
+    <!-- Metal BBQ skewer diagonally above -->
+    <line x1="118" y1="158" x2="304" y2="210" stroke="#858E94" stroke-width="4" stroke-linecap="round"/>
+    <rect x="92" y="142" width="32" height="16" rx="6" transform="rotate(15 108 150)" fill="url(#wood_07)" stroke="#5E3E22" stroke-width="2"/>
+    <rect x="164" y="156" width="28" height="24" rx="8" transform="rotate(15 178 168)" fill="#964C39" stroke="#5C2A1E" stroke-width="2"/>
+    <circle cx="206" cy="178" r="12" fill="#D4745A" stroke="#7A3727" stroke-width="2"/>
+    <rect x="224" y="172" width="28" height="24" rx="8" transform="rotate(15 238 184)" fill="#8B4533" stroke="#5C2A1E" stroke-width="2"/>
+    <circle cx="266" cy="194" r="11" fill="#7D915E" stroke="#4D5C38" stroke-width="2"/>
+
+    <!-- Chilled golden beer glass on right -->
+    <path d="M342 186 L414 186 L402 364 C401 372, 394 376, 386 376 L370 376 C362 376, 355 372, 354 364 Z"
+      fill="url(#gold_07)" stroke="#8A672C" stroke-width="2.6"/>
+    <!-- Beer foam -->
+    <path d="M338 192 C336 172, 354 162, 368 170 C378 158, 400 162, 404 174 C418 172, 424 186, 414 198 C402 204, 352 204, 338 192 Z"
+      fill="#FFFDF9" stroke="#C7B69F" stroke-width="2"/>
+    <line x1="358" y1="214" x2="365" y2="344" stroke="#FFF8DF" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+    <circle cx="384" cy="316" r="4" fill="#FFF7D6" opacity="0.7"/>
+    <circle cx="390" cy="276" r="3" fill="#FFF7D6" opacity="0.7"/>
+    <circle cx="378" cy="248" r="3.5" fill="#FFF7D6" opacity="0.7"/>
+  
+  </g>
+
+  <!-- Subtle paper texture overlay -->
+  <rect width="500" height="500" filter="url(#paperGrain_07)" pointer-events="none"/>
+</svg>

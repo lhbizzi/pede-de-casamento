@@ -1,8 +1,52 @@
-import React from "react";
+import { useEffect, useRef, useState } from "react";
 import "./Cerimonia.css";
 import fotoIgreja from "../../assets/fotoIgreja.jpeg";
 
 export default function Cerimonia() {
+  const mapWrapperRef = useRef(null);
+  const [mapKey, setMapKey] = useState(0);
+
+  useEffect(() => {
+    const wrapper = mapWrapperRef.current;
+    if (!wrapper) return;
+
+    let lastWidth = Math.round(wrapper.getBoundingClientRect().width);
+    let lastDpr = window.devicePixelRatio || 1;
+    let timeoutId;
+
+    const scheduleRemount = () => {
+      const currentWidth = Math.round(wrapper.getBoundingClientRect().width);
+      const currentDpr = window.devicePixelRatio || 1;
+
+      if (
+        Math.abs(currentWidth - lastWidth) >= 20 ||
+        currentDpr !== lastDpr
+      ) {
+        lastWidth = currentWidth;
+        lastDpr = currentDpr;
+        clearTimeout(timeoutId);
+        timeoutId = setTimeout(() => {
+          setMapKey((prev) => prev + 1);
+        }, 250);
+      }
+    };
+
+    let resizeObserver;
+    if (typeof ResizeObserver !== "undefined") {
+      resizeObserver = new ResizeObserver(scheduleRemount);
+      resizeObserver.observe(wrapper);
+    }
+
+    window.addEventListener("resize", scheduleRemount);
+    window.addEventListener("orientationchange", scheduleRemount);
+
+    return () => {
+      clearTimeout(timeoutId);
+      if (resizeObserver) resizeObserver.disconnect();
+      window.removeEventListener("resize", scheduleRemount);
+      window.removeEventListener("orientationchange", scheduleRemount);
+    };
+  }, []);
   const scrollToTop = (e) => {
     if (e) {
       e.preventDefault();
@@ -29,12 +73,8 @@ export default function Cerimonia() {
   const churchName = "Paróquia Nossa Senhora das Graças";
   const addressText =
     "Av. Major Nicácio, 1779 - Cidade Nova, Franca - SP, 14401-135";
-  const mapsSearchUrl =
-    "https://www.google.com/maps/search/?api=1&query=Par%C3%B3quia+Nossa+Senhora+das+Gra%C3%A7as+Avenida+Major+Nicacio+Franca+SP";
-  const mapsDirectionsUrl =
-    "https://www.google.com/maps/dir/?api=1&destination=Par%C3%B3quia+Nossa+Senhora+das+Gra%C3%A7as+Avenida+Major+Nicacio+Franca+SP";
   const embedMapsUrl =
-    "https://maps.google.com/maps?q=Par%C3%B3quia+Nossa+Senhora+das+Gra%C3%A7as,+Av.+Major+Nic%C3%A1cio,+1779+-+Cidade+Nova,+Franca+-+SP&t=&z=16&ie=UTF8&iwloc=&output=embed";
+    "https://www.google.com/maps?q=Par%C3%B3quia+Nossa+Senhora+das+Gra%C3%A7as,+Av.+Major+Nic%C3%A1cio,+1779+-+Cidade+Nova,+Franca+-+SP&hl=pt-BR&z=16&output=embed";
 
   return (
     <section id="cerimonia" className="cerimonia-section">
@@ -212,20 +252,20 @@ export default function Cerimonia() {
               <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
               <circle cx="12" cy="10" r="3"></circle>
             </svg>
-            <span>
-              {churchName} • {addressText}
-            </span>
+            {churchName} • {addressText}
           </p>
         </div>
 
         {/* Map Section */}
-        <div id="local" className="cerimonia-map-wrapper">
+        <div id="local" ref={mapWrapperRef} className="cerimonia-map-wrapper">
           <iframe
+            key={mapKey}
             title="Local da Cerimônia no Google Maps"
             src={embedMapsUrl}
             className="cerimonia-map-iframe"
-            loading="lazy"
-            allowFullScreen=""
+            width="100%"
+            height="100%"
+            allowFullScreen
             referrerPolicy="no-referrer-when-downgrade"
           />
         </div>

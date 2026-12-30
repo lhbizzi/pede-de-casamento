@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500" role="img" aria-label="Ilustração do presente 17">
+  <defs>
+    <radialGradient id="paperBg_17" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#FCFBF8"/>
+      <stop offset="70%" stop-color="#F7F4EE"/>
+      <stop offset="100%" stop-color="#EFECE3"/>
+    </radialGradient>
+    <radialGradient id="washA_17" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F8E5C8" stop-opacity="0.62"/>
+      <stop offset="65%" stop-color="#F8E5C8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#F8E5C8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="washB_17" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F2D7D3" stop-opacity="0.58"/>
+      <stop offset="65%" stop-color="#F2D7D3" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#F2D7D3" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="paperGrain_17" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.55  0 0 0 0 0.48  0 0 0 0 0.40  0 0 0 0.045 0"/>
+    </filter>
+    <filter id="softShadow_17" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#5C493E" flood-opacity="0.14"/>
+    </filter>
+    <linearGradient id="terracotta_17" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CC937C"/>
+      <stop offset="55%" stop-color="#B37D68"/>
+      <stop offset="100%" stop-color="#92604E"/>
+    </linearGradient>
+    <linearGradient id="sage_17" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BA882"/>
+      <stop offset="55%" stop-color="#7C8966"/>
+      <stop offset="100%" stop-color="#606B4E"/>
+    </linearGradient>
+    <linearGradient id="cream_17" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="60%" stop-color="#F2EAE0"/>
+      <stop offset="100%" stop-color="#DFD3C3"/>
+    </linearGradient>
+    <linearGradient id="wood_17" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CCA278"/>
+      <stop offset="55%" stop-color="#A87A51"/>
+      <stop offset="100%" stop-color="#7E5736"/>
+    </linearGradient>
+    <linearGradient id="steel_17" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F1F3F4"/>
+      <stop offset="45%" stop-color="#C9CFD3"/>
+      <stop offset="80%" stop-color="#9BA3A9"/>
+      <stop offset="100%" stop-color="#7B8389"/>
+    </linearGradient>
+    <linearGradient id="charcoal_17" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#696868"/>
+      <stop offset="55%" stop-color="#474647"/>
+      <stop offset="100%" stop-color="#2E2D2E"/>
+    </linearGradient>
+    <linearGradient id="gold_17" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2DA9C"/>
+      <stop offset="50%" stop-color="#D4AE60"/>
+      <stop offset="100%" stop-color="#A8823B"/>
+    </linearGradient>
+    <linearGradient id="blush_17" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2CEC7"/>
+      <stop offset="55%" stop-color="#DFABA2"/>
+      <stop offset="100%" stop-color="#C3877D"/>
+    </linearGradient>
+    <linearGradient id="glass_17" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.82"/>
+      <stop offset="45%" stop-color="#DCEAEF" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#B5CED8" stop-opacity="0.62"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Textured watercolor paper base -->
+  <rect width="500" height="500" fill="url(#paperBg_17)"/>
+  <ellipse cx="220" cy="235" rx="185" ry="155" fill="url(#washA_17)"/>
+  <ellipse cx="295" cy="275" rx="170" ry="145" fill="url(#washB_17)"/>
+  
+    <!-- Delicate botanical olive sprigs framing the composition -->
+    <g opacity="0.72" transform="translate(56, 368) rotate(-28)">
+      <path d="M0 0 Q18 -26 42 -58" stroke="#6E7B58" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <ellipse cx="10" cy="-18" rx="10" ry="4.5" transform="rotate(-35 10 -18)" fill="#8B9972"/>
+      <ellipse cx="26" cy="-24" rx="10" ry="4.5" transform="rotate(25 26 -24)" fill="#7A8963"/>
+      <ellipse cx="22" cy="-42" rx="9" ry="4" transform="rotate(-30 22 -42)" fill="#9BA884"/>
+      <ellipse cx="38" cy="-46" rx="9" ry="4" transform="rotate(20 38 -46)" fill="#8B9972"/>
+      <ellipse cx="44" cy="-62" rx="8" ry="3.6" transform="rotate(-12 44 -62)" fill="#A5B28E"/>
+    </g>
+    <g opacity="0.68" transform="translate(444, 128) rotate(148)">
+      <path d="M0 0 Q16 -24 38 -52" stroke="#6E7B58" stroke-width="1.9" fill="none" stroke-linecap="round"/>
+      <ellipse cx="9" cy="-16" rx="9.5" ry="4.2" transform="rotate(-35 9 -16)" fill="#8B9972"/>
+      <ellipse cx="24" cy="-22" rx="9.5" ry="4.2" transform="rotate(25 24 -22)" fill="#7A8963"/>
+      <ellipse cx="20" cy="-38" rx="8.5" ry="3.8" transform="rotate(-30 20 -38)" fill="#9BA884"/>
+      <ellipse cx="35" cy="-42" rx="8.5" ry="3.8" transform="rotate(20 35 -42)" fill="#8B9972"/>
+      <ellipse cx="40" cy="-56" rx="7.5" ry="3.4" transform="rotate(-10 40 -56)" fill="#A5B28E"/>
+    </g>
+    <g opacity="0.38" fill="#C79E88">
+      <circle cx="102" cy="96" r="3.2"/>
+      <circle cx="114" cy="84" r="1.8"/>
+      <circle cx="404" cy="396" r="3.6"/>
+      <circle cx="388" cy="408" r="2"/>
+      <circle cx="422" cy="384" r="1.6"/>
+      <circle cx="88" cy="402" r="2.2"/>
+    </g>
+
+  <!-- Ground wash shadow -->
+  <ellipse cx="250" cy="392" rx="132" ry="20" fill="#B7A896" opacity="0.22"/>
+
+  <!-- Main illustration -->
+  <g filter="url(#softShadow_17)">
+    
+    <!-- Romantic candlelit dinner: tall tapered candles in brass holders, red wine glasses, warm glow -->
+    <!-- Warm candle halos -->
+    <circle cx="212" cy="136" r="46" fill="#F8D57E" opacity="0.28"/>
+    <circle cx="288" cy="152" r="40" fill="#F8D57E" opacity="0.24"/>
+
+    <!-- Left tall brass candlestick -->
+    <ellipse cx="212" cy="128" rx="9" ry="18" fill="#F5BE58"/>
+    <ellipse cx="212" cy="133" rx="4.5" ry="9" fill="#FFF9E0"/>
+    <rect x="204" y="148" width="16" height="118" rx="3" fill="#FFFBF3" stroke="#C8B69F" stroke-width="1.8"/>
+    <path d="M196 266 H228 L220 278 H204 Z" fill="url(#gold_17)" stroke="#8A692C" stroke-width="2"/>
+    <rect x="208" y="278" width="8" height="74" fill="url(#gold_17)" stroke="#8A692C" stroke-width="1.8"/>
+    <ellipse cx="212" cy="356" rx="28" ry="8" fill="url(#gold_17)" stroke="#8A692C" stroke-width="2"/>
+
+    <!-- Right slightly shorter brass candlestick -->
+    <ellipse cx="288" cy="146" rx="8" ry="16" fill="#F5BE58"/>
+    <ellipse cx="288" cy="150" rx="4" ry="8" fill="#FFF9E0"/>
+    <rect x="280" y="164" width="16" height="106" rx="3" fill="#FFFBF3" stroke="#C8B69F" stroke-width="1.8"/>
+    <path d="M272 270 H304 L296 282 H280 Z" fill="url(#gold_17)" stroke="#8A692C" stroke-width="2"/>
+    <rect x="284" y="282" width="8" height="70" fill="url(#gold_17)" stroke="#8A692C" stroke-width="1.8"/>
+    <ellipse cx="288" cy="356" rx="26" ry="8" fill="url(#gold_17)" stroke="#8A692C" stroke-width="2"/>
+
+    <!-- Red wine glass left -->
+    <path d="M108 208 L174 208 C174 268, 158 288, 141 288 C124 288, 108 268, 108 208 Z"
+      fill="url(#glass_17)" stroke="#83939B" stroke-width="2.2"/>
+    <path d="M114 244 L168 244 C166 272, 154 284, 141 284 C128 284, 116 272, 114 244 Z" fill="#8E2D38" opacity="0.86"/>
+    <line x1="141" y1="288" x2="141" y2="354" stroke="#83939B" stroke-width="3.5"/>
+    <ellipse cx="141" cy="356" rx="26" ry="7" fill="url(#glass_17)" stroke="#83939B" stroke-width="2"/>
+
+    <!-- Red wine glass right -->
+    <path d="M326 208 L392 208 C392 268, 376 288, 359 288 C342 288, 326 268, 326 208 Z"
+      fill="url(#glass_17)" stroke="#83939B" stroke-width="2.2"/>
+    <path d="M332 244 L386 244 C384 272, 372 284, 359 284 C346 284, 334 272, 332 244 Z" fill="#8E2D38" opacity="0.86"/>
+    <line x1="359" y1="288" x2="359" y2="354" stroke="#83939B" stroke-width="3.5"/>
+    <ellipse cx="359" cy="356" rx="26" ry="7" fill="url(#glass_17)" stroke="#83939B" stroke-width="2"/>
+
+    <!-- Scattered rose petals -->
+    <path d="M232 372 C244 358, 266 364, 258 378 C248 386, 236 382, 232 372 Z" fill="#C96B64" opacity="0.85"/>
+    <path d="M174 374 C186 362, 204 370, 194 382 C184 388, 176 382, 174 374 Z" fill="#DF958C" opacity="0.82"/>
+    <path d="M306 376 C318 364, 338 372, 328 384 C316 390, 308 384, 306 376 Z" fill="#C96B64" opacity="0.8"/>
+  
+  </g>
+
+  <!-- Subtle paper texture overlay -->
+  <rect width="500" height="500" filter="url(#paperGrain_17)" pointer-events="none"/>
+</svg>

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500" role="img" aria-label="Ilustração do presente 32">
+  <defs>
+    <radialGradient id="paperBg_32" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#FCFBF8"/>
+      <stop offset="70%" stop-color="#F7F4EE"/>
+      <stop offset="100%" stop-color="#EFECE3"/>
+    </radialGradient>
+    <radialGradient id="washA_32" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E4ECDC" stop-opacity="0.62"/>
+      <stop offset="65%" stop-color="#E4ECDC" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#E4ECDC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="washB_32" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F5E4D6" stop-opacity="0.58"/>
+      <stop offset="65%" stop-color="#F5E4D6" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#F5E4D6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="paperGrain_32" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.55  0 0 0 0 0.48  0 0 0 0 0.40  0 0 0 0.045 0"/>
+    </filter>
+    <filter id="softShadow_32" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#5C493E" flood-opacity="0.14"/>
+    </filter>
+    <linearGradient id="terracotta_32" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CC937C"/>
+      <stop offset="55%" stop-color="#B37D68"/>
+      <stop offset="100%" stop-color="#92604E"/>
+    </linearGradient>
+    <linearGradient id="sage_32" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BA882"/>
+      <stop offset="55%" stop-color="#7C8966"/>
+      <stop offset="100%" stop-color="#606B4E"/>
+    </linearGradient>
+    <linearGradient id="cream_32" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="60%" stop-color="#F2EAE0"/>
+      <stop offset="100%" stop-color="#DFD3C3"/>
+    </linearGradient>
+    <linearGradient id="wood_32" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CCA278"/>
+      <stop offset="55%" stop-color="#A87A51"/>
+      <stop offset="100%" stop-color="#7E5736"/>
+    </linearGradient>
+    <linearGradient id="steel_32" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F1F3F4"/>
+      <stop offset="45%" stop-color="#C9CFD3"/>
+      <stop offset="80%" stop-color="#9BA3A9"/>
+      <stop offset="100%" stop-color="#7B8389"/>
+    </linearGradient>
+    <linearGradient id="charcoal_32" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#696868"/>
+      <stop offset="55%" stop-color="#474647"/>
+      <stop offset="100%" stop-color="#2E2D2E"/>
+    </linearGradient>
+    <linearGradient id="gold_32" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2DA9C"/>
+      <stop offset="50%" stop-color="#D4AE60"/>
+      <stop offset="100%" stop-color="#A8823B"/>
+    </linearGradient>
+    <linearGradient id="blush_32" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2CEC7"/>
+      <stop offset="55%" stop-color="#DFABA2"/>
+      <stop offset="100%" stop-color="#C3877D"/>
+    </linearGradient>
+    <linearGradient id="glass_32" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.82"/>
+      <stop offset="45%" stop-color="#DCEAEF" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#B5CED8" stop-opacity="0.62"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Textured watercolor paper base -->
+  <rect width="500" height="500" fill="url(#paperBg_32)"/>
+  <ellipse cx="220" cy="235" rx="185" ry="155" fill="url(#washA_32)"/>
+  <ellipse cx="295" cy="275" rx="170" ry="145" fill="url(#washB_32)"/>
+  
+    <!-- Delicate botanical olive sprigs framing the composition -->
+    <g opacity="0.72" transform="translate(56, 368) rotate(-28)">
+      <path d="M0 0 Q18 -26 42 -58" stroke="#6E7B58" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <ellipse cx="10" cy="-18" rx="10" ry="4.5" transform="rotate(-35 10 -18)" fill="#8B9972"/>
+      <ellipse cx="26" cy="-24" rx="10" ry="4.5" transform="rotate(25 26 -24)" fill="#7A8963"/>
+      <ellipse cx="22" cy="-42" rx="9" ry="4" transform="rotate(-30 22 -42)" fill="#9BA884"/>
+      <ellipse cx="38" cy="-46" rx="9" ry="4" transform="rotate(20 38 -46)" fill="#8B9972"/>
+      <ellipse cx="44" cy="-62" rx="8" ry="3.6" transform="rotate(-12 44 -62)" fill="#A5B28E"/>
+    </g>
+    <g opacity="0.68" transform="translate(444, 128) rotate(148)">
+      <path d="M0 0 Q16 -24 38 -52" stroke="#6E7B58" stroke-width="1.9" fill="none" stroke-linecap="round"/>
+      <ellipse cx="9" cy="-16" rx="9.5" ry="4.2" transform="rotate(-35 9 -16)" fill="#8B9972"/>
+      <ellipse cx="24" cy="-22" rx="9.5" ry="4.2" transform="rotate(25 24 -22)" fill="#7A8963"/>
+      <ellipse cx="20" cy="-38" rx="8.5" ry="3.8" transform="rotate(-30 20 -38)" fill="#9BA884"/>
+      <ellipse cx="35" cy="-42" rx="8.5" ry="3.8" transform="rotate(20 35 -42)" fill="#8B9972"/>
+      <ellipse cx="40" cy="-56" rx="7.5" ry="3.4" transform="rotate(-10 40 -56)" fill="#A5B28E"/>
+    </g>
+    <g opacity="0.38" fill="#C79E88">
+      <circle cx="102" cy="96" r="3.2"/>
+      <circle cx="114" cy="84" r="1.8"/>
+      <circle cx="404" cy="396" r="3.6"/>
+      <circle cx="388" cy="408" r="2"/>
+      <circle cx="422" cy="384" r="1.6"/>
+      <circle cx="88" cy="402" r="2.2"/>
+    </g>
+
+  <!-- Ground wash shadow -->
+  <ellipse cx="250" cy="392" rx="132" ry="20" fill="#B7A896" opacity="0.22"/>
+
+  <!-- Main illustration -->
+  <g filter="url(#softShadow_32)">
+    
+    <!-- Nursery painting kit: pastel paint cans, wooden roller, paintbrush, plush teddy bear -->
+    <!-- Soft sage paint swatch behind -->
+    <path d="M116 144 Q246 116 376 150 L364 218 Q246 196 126 218 Z" fill="#B5C4A2" opacity="0.45"/>
+
+    <!-- Wooden paint roller -->
+    <g transform="translate(212, 168) rotate(-18)">
+      <rect x="-56" y="-22" width="112" height="36" rx="14" fill="url(#sage_32)" stroke="#556244" stroke-width="2.4"/>
+      <path d="M56 -4 H72 V24 H0 V48" stroke="#7F888E" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="-10" y="46" width="20" height="72" rx="9" fill="url(#wood_32)" stroke="#684729" stroke-width="2.2"/>
+    </g>
+
+    <!-- Pastel cream & sage paint can left -->
+    <rect x="110" y="256" width="118" height="114" rx="12" fill="url(#steel_32)" stroke="#6E777D" stroke-width="2.5"/>
+    <ellipse cx="169" cy="256" rx="59" ry="14" fill="#E3E8EA" stroke="#6E777D" stroke-width="2.2"/>
+    <ellipse cx="169" cy="256" rx="48" ry="10" fill="#B3C39E"/>
+    <!-- Paint drips -->
+    <path d="M126 266 C126 294, 144 294, 144 268 C144 282, 158 282, 158 268 L158 310 C158 320, 174 320, 174 310 L174 268 Z" fill="#B3C39E"/>
+
+    <!-- Sweet plush beige teddy bear sitting on right -->
+    <g transform="translate(324, 294)">
+      <!-- Ears -->
+      <circle cx="-36" cy="-76" r="16" fill="#C9A27B" stroke="#7D5B3B" stroke-width="2.2"/>
+      <circle cx="36" cy="-76" r="16" fill="#C9A27B" stroke="#7D5B3B" stroke-width="2.2"/>
+      <circle cx="-36" cy="-76" r="8" fill="#E6C9AA"/>
+      <circle cx="36" cy="-76" r="8" fill="#E6C9AA"/>
+      <!-- Body -->
+      <ellipse cx="0" cy="24" rx="48" ry="52" fill="#CFA982" stroke="#7D5B3B" stroke-width="2.4"/>
+      <ellipse cx="0" cy="28" rx="28" ry="32" fill="#EBD5BC"/>
+      <!-- Head -->
+      <circle cx="0" cy="-46" r="40" fill="#D5B08A" stroke="#7D5B3B" stroke-width="2.4"/>
+      <!-- Snout & eyes -->
+      <ellipse cx="0" cy="-34" rx="16" ry="12" fill="#F2E2CE"/>
+      <ellipse cx="0" cy="-38" rx="6" ry="4.5" fill="#5A3F2B"/>
+      <circle cx="-14" cy="-52" r="4" fill="#473325"/>
+      <circle cx="14" cy="-52" r="4" fill="#473325"/>
+      <!-- Little terracotta bow tie -->
+      <path d="M0 -8 L-16 -16 L-16 0 Z M0 -8 L16 -16 L16 0 Z" fill="url(#terracotta_32)"/>
+      <circle cx="0" cy="-8" r="4.5" fill="#8C5947"/>
+      <!-- Paws -->
+      <ellipse cx="-42" cy="14" rx="16" ry="24" transform="rotate(20 -42 14)" fill="#C9A27B" stroke="#7D5B3B" stroke-width="2.2"/>
+      <ellipse cx="42" cy="14" rx="16" ry="24" transform="rotate(-20 42 14)" fill="#C9A27B" stroke="#7D5B3B" stroke-width="2.2"/>
+      <ellipse cx="-32" cy="64" rx="22" ry="16" fill="#C9A27B" stroke="#7D5B3B" stroke-width="2.2"/>
+      <ellipse cx="32" cy="64" rx="22" ry="16" fill="#C9A27B" stroke="#7D5B3B" stroke-width="2.2"/>
+    </g>
+  
+  </g>
+
+  <!-- Subtle paper texture overlay -->
+  <rect width="500" height="500" filter="url(#paperGrain_32)" pointer-events="none"/>
+</svg>

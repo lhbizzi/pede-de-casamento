@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500" role="img" aria-label="Ilustração do presente 14">
+  <defs>
+    <radialGradient id="paperBg_14" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#FCFBF8"/>
+      <stop offset="70%" stop-color="#F7F4EE"/>
+      <stop offset="100%" stop-color="#EFECE3"/>
+    </radialGradient>
+    <radialGradient id="washA_14" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F5DDD6" stop-opacity="0.62"/>
+      <stop offset="65%" stop-color="#F5DDD6" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#F5DDD6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="washB_14" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F2EAD9" stop-opacity="0.58"/>
+      <stop offset="65%" stop-color="#F2EAD9" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#F2EAD9" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="paperGrain_14" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.55  0 0 0 0 0.48  0 0 0 0 0.40  0 0 0 0.045 0"/>
+    </filter>
+    <filter id="softShadow_14" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#5C493E" flood-opacity="0.14"/>
+    </filter>
+    <linearGradient id="terracotta_14" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CC937C"/>
+      <stop offset="55%" stop-color="#B37D68"/>
+      <stop offset="100%" stop-color="#92604E"/>
+    </linearGradient>
+    <linearGradient id="sage_14" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BA882"/>
+      <stop offset="55%" stop-color="#7C8966"/>
+      <stop offset="100%" stop-color="#606B4E"/>
+    </linearGradient>
+    <linearGradient id="cream_14" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="60%" stop-color="#F2EAE0"/>
+      <stop offset="100%" stop-color="#DFD3C3"/>
+    </linearGradient>
+    <linearGradient id="wood_14" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CCA278"/>
+      <stop offset="55%" stop-color="#A87A51"/>
+      <stop offset="100%" stop-color="#7E5736"/>
+    </linearGradient>
+    <linearGradient id="steel_14" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F1F3F4"/>
+      <stop offset="45%" stop-color="#C9CFD3"/>
+      <stop offset="80%" stop-color="#9BA3A9"/>
+      <stop offset="100%" stop-color="#7B8389"/>
+    </linearGradient>
+    <linearGradient id="charcoal_14" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#696868"/>
+      <stop offset="55%" stop-color="#474647"/>
+      <stop offset="100%" stop-color="#2E2D2E"/>
+    </linearGradient>
+    <linearGradient id="gold_14" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2DA9C"/>
+      <stop offset="50%" stop-color="#D4AE60"/>
+      <stop offset="100%" stop-color="#A8823B"/>
+    </linearGradient>
+    <linearGradient id="blush_14" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2CEC7"/>
+      <stop offset="55%" stop-color="#DFABA2"/>
+      <stop offset="100%" stop-color="#C3877D"/>
+    </linearGradient>
+    <linearGradient id="glass_14" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.82"/>
+      <stop offset="45%" stop-color="#DCEAEF" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#B5CED8" stop-opacity="0.62"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Textured watercolor paper base -->
+  <rect width="500" height="500" fill="url(#paperBg_14)"/>
+  <ellipse cx="220" cy="235" rx="185" ry="155" fill="url(#washA_14)"/>
+  <ellipse cx="295" cy="275" rx="170" ry="145" fill="url(#washB_14)"/>
+  
+    <!-- Delicate botanical olive sprigs framing the composition -->
+    <g opacity="0.72" transform="translate(56, 368) rotate(-28)">
+      <path d="M0 0 Q18 -26 42 -58" stroke="#6E7B58" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <ellipse cx="10" cy="-18" rx="10" ry="4.5" transform="rotate(-35 10 -18)" fill="#8B9972"/>
+      <ellipse cx="26" cy="-24" rx="10" ry="4.5" transform="rotate(25 26 -24)" fill="#7A8963"/>
+      <ellipse cx="22" cy="-42" rx="9" ry="4" transform="rotate(-30 22 -42)" fill="#9BA884"/>
+      <ellipse cx="38" cy="-46" rx="9" ry="4" transform="rotate(20 38 -46)" fill="#8B9972"/>
+      <ellipse cx="44" cy="-62" rx="8" ry="3.6" transform="rotate(-12 44 -62)" fill="#A5B28E"/>
+    </g>
+    <g opacity="0.68" transform="translate(444, 128) rotate(148)">
+      <path d="M0 0 Q16 -24 38 -52" stroke="#6E7B58" stroke-width="1.9" fill="none" stroke-linecap="round"/>
+      <ellipse cx="9" cy="-16" rx="9.5" ry="4.2" transform="rotate(-35 9 -16)" fill="#8B9972"/>
+      <ellipse cx="24" cy="-22" rx="9.5" ry="4.2" transform="rotate(25 24 -22)" fill="#7A8963"/>
+      <ellipse cx="20" cy="-38" rx="8.5" ry="3.8" transform="rotate(-30 20 -38)" fill="#9BA884"/>
+      <ellipse cx="35" cy="-42" rx="8.5" ry="3.8" transform="rotate(20 35 -42)" fill="#8B9972"/>
+      <ellipse cx="40" cy="-56" rx="7.5" ry="3.4" transform="rotate(-10 40 -56)" fill="#A5B28E"/>
+    </g>
+    <g opacity="0.38" fill="#C79E88">
+      <circle cx="102" cy="96" r="3.2"/>
+      <circle cx="114" cy="84" r="1.8"/>
+      <circle cx="404" cy="396" r="3.6"/>
+      <circle cx="388" cy="408" r="2"/>
+      <circle cx="422" cy="384" r="1.6"/>
+      <circle cx="88" cy="402" r="2.2"/>
+    </g>
+
+  <!-- Ground wash shadow -->
+  <ellipse cx="250" cy="392" rx="132" ry="20" fill="#B7A896" opacity="0.22"/>
+
+  <!-- Main illustration -->
+  <g filter="url(#softShadow_14)">
+    
+    <!-- Dinner with girlfriends: two wine glasses, gourmet pasta plate, glowing candle, small flowers -->
+    <!-- Taper candle behind -->
+    <rect x="242" y="136" width="16" height="96" rx="4" fill="#FCF6EA" stroke="#BCA994" stroke-width="2"/>
+    <ellipse cx="250" cy="116" rx="8" ry="16" fill="#F4C76E"/>
+    <ellipse cx="250" cy="120" rx="4" ry="8" fill="#FFF8DC"/>
+    <circle cx="250" cy="118" r="26" fill="#F8D88C" opacity="0.28"/>
+
+    <!-- Left wine glass -->
+    <path d="M126 160 L190 160 C190 218, 174 238, 158 238 C142 238, 126 218, 126 160 Z"
+      fill="url(#glass_14)" stroke="#88989F" stroke-width="2.2"/>
+    <path d="M132 194 L184 194 C182 222, 170 234, 158 234 C146 234, 134 222, 132 194 Z" fill="#D4847C" opacity="0.8"/>
+    <line x1="158" y1="238" x2="158" y2="306" stroke="#88989F" stroke-width="3.5"/>
+    <ellipse cx="158" cy="308" rx="26" ry="7" fill="url(#glass_14)" stroke="#88989F" stroke-width="2"/>
+
+    <!-- Right wine glass -->
+    <path d="M310 160 L374 160 C374 218, 358 238, 342 238 C326 238, 310 218, 310 160 Z"
+      fill="url(#glass_14)" stroke="#88989F" stroke-width="2.2"/>
+    <path d="M316 194 L368 194 C366 222, 354 234, 342 234 C330 234, 318 222, 316 194 Z" fill="#D4847C" opacity="0.8"/>
+    <line x1="342" y1="238" x2="342" y2="306" stroke="#88989F" stroke-width="3.5"/>
+    <ellipse cx="342" cy="308" rx="26" ry="7" fill="url(#glass_14)" stroke="#88989F" stroke-width="2"/>
+
+    <!-- Gourmet ceramic pasta plate in front -->
+    <ellipse cx="250" cy="322" rx="116" ry="52" fill="url(#cream_14)" stroke="#A69584" stroke-width="2.5"/>
+    <ellipse cx="250" cy="320" rx="86" ry="36" fill="#FAF6EF" stroke="#D5C8B8" stroke-width="1.8"/>
+    <!-- Swirled pasta + tomato + basil -->
+    <path d="M196 318 C212 292, 286 292, 304 318 C288 342, 212 342, 196 318 Z" fill="#E8C688"/>
+    <path d="M206 316 Q230 296 254 314 T294 316" stroke="#CFA158" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M214 326 Q244 306 284 324" stroke="#CFA158" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <circle cx="228" cy="312" r="9" fill="#C95E4B"/>
+    <circle cx="268" cy="322" r="8" fill="#C95E4B"/>
+    <ellipse cx="252" cy="308" rx="11" ry="6" transform="rotate(-18 252 308)" fill="#6C8552"/>
+    <ellipse cx="242" cy="322" rx="9" ry="5" transform="rotate(24 242 322)" fill="#7E9763"/>
+  
+  </g>
+
+  <!-- Subtle paper texture overlay -->
+  <rect width="500" height="500" filter="url(#paperGrain_14)" pointer-events="none"/>
+</svg>

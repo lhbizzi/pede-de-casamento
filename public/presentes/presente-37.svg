@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500" role="img" aria-label="Ilustração do presente 37">
+  <defs>
+    <radialGradient id="paperBg_37" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#FCFBF8"/>
+      <stop offset="70%" stop-color="#F7F4EE"/>
+      <stop offset="100%" stop-color="#EFECE3"/>
+    </radialGradient>
+    <radialGradient id="washA_37" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F8E7C8" stop-opacity="0.62"/>
+      <stop offset="65%" stop-color="#F8E7C8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#F8E7C8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="washB_37" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F4DDD6" stop-opacity="0.58"/>
+      <stop offset="65%" stop-color="#F4DDD6" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#F4DDD6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="paperGrain_37" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.55  0 0 0 0 0.48  0 0 0 0 0.40  0 0 0 0.045 0"/>
+    </filter>
+    <filter id="softShadow_37" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#5C493E" flood-opacity="0.14"/>
+    </filter>
+    <linearGradient id="terracotta_37" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CC937C"/>
+      <stop offset="55%" stop-color="#B37D68"/>
+      <stop offset="100%" stop-color="#92604E"/>
+    </linearGradient>
+    <linearGradient id="sage_37" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BA882"/>
+      <stop offset="55%" stop-color="#7C8966"/>
+      <stop offset="100%" stop-color="#606B4E"/>
+    </linearGradient>
+    <linearGradient id="cream_37" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="60%" stop-color="#F2EAE0"/>
+      <stop offset="100%" stop-color="#DFD3C3"/>
+    </linearGradient>
+    <linearGradient id="wood_37" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CCA278"/>
+      <stop offset="55%" stop-color="#A87A51"/>
+      <stop offset="100%" stop-color="#7E5736"/>
+    </linearGradient>
+    <linearGradient id="steel_37" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F1F3F4"/>
+      <stop offset="45%" stop-color="#C9CFD3"/>
+      <stop offset="80%" stop-color="#9BA3A9"/>
+      <stop offset="100%" stop-color="#7B8389"/>
+    </linearGradient>
+    <linearGradient id="charcoal_37" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#696868"/>
+      <stop offset="55%" stop-color="#474647"/>
+      <stop offset="100%" stop-color="#2E2D2E"/>
+    </linearGradient>
+    <linearGradient id="gold_37" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2DA9C"/>
+      <stop offset="50%" stop-color="#D4AE60"/>
+      <stop offset="100%" stop-color="#A8823B"/>
+    </linearGradient>
+    <linearGradient id="blush_37" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2CEC7"/>
+      <stop offset="55%" stop-color="#DFABA2"/>
+      <stop offset="100%" stop-color="#C3877D"/>
+    </linearGradient>
+    <linearGradient id="glass_37" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.82"/>
+      <stop offset="45%" stop-color="#DCEAEF" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#B5CED8" stop-opacity="0.62"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Textured watercolor paper base -->
+  <rect width="500" height="500" fill="url(#paperBg_37)"/>
+  <ellipse cx="220" cy="235" rx="185" ry="155" fill="url(#washA_37)"/>
+  <ellipse cx="295" cy="275" rx="170" ry="145" fill="url(#washB_37)"/>
+  
+    <!-- Delicate botanical olive sprigs framing the composition -->
+    <g opacity="0.72" transform="translate(56, 368) rotate(-28)">
+      <path d="M0 0 Q18 -26 42 -58" stroke="#6E7B58" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <ellipse cx="10" cy="-18" rx="10" ry="4.5" transform="rotate(-35 10 -18)" fill="#8B9972"/>
+      <ellipse cx="26" cy="-24" rx="10" ry="4.5" transform="rotate(25 26 -24)" fill="#7A8963"/>
+      <ellipse cx="22" cy="-42" rx="9" ry="4" transform="rotate(-30 22 -42)" fill="#9BA884"/>
+      <ellipse cx="38" cy="-46" rx="9" ry="4" transform="rotate(20 38 -46)" fill="#8B9972"/>
+      <ellipse cx="44" cy="-62" rx="8" ry="3.6" transform="rotate(-12 44 -62)" fill="#A5B28E"/>
+    </g>
+    <g opacity="0.68" transform="translate(444, 128) rotate(148)">
+      <path d="M0 0 Q16 -24 38 -52" stroke="#6E7B58" stroke-width="1.9" fill="none" stroke-linecap="round"/>
+      <ellipse cx="9" cy="-16" rx="9.5" ry="4.2" transform="rotate(-35 9 -16)" fill="#8B9972"/>
+      <ellipse cx="24" cy="-22" rx="9.5" ry="4.2" transform="rotate(25 24 -22)" fill="#7A8963"/>
+      <ellipse cx="20" cy="-38" rx="8.5" ry="3.8" transform="rotate(-30 20 -38)" fill="#9BA884"/>
+      <ellipse cx="35" cy="-42" rx="8.5" ry="3.8" transform="rotate(20 35 -42)" fill="#8B9972"/>
+      <ellipse cx="40" cy="-56" rx="7.5" ry="3.4" transform="rotate(-10 40 -56)" fill="#A5B28E"/>
+    </g>
+    <g opacity="0.38" fill="#C79E88">
+      <circle cx="102" cy="96" r="3.2"/>
+      <circle cx="114" cy="84" r="1.8"/>
+      <circle cx="404" cy="396" r="3.6"/>
+      <circle cx="388" cy="408" r="2"/>
+      <circle cx="422" cy="384" r="1.6"/>
+      <circle cx="88" cy="402" r="2.2"/>
+    </g>
+
+  <!-- Ground wash shadow -->
+  <ellipse cx="250" cy="392" rx="132" ry="20" fill="#B7A896" opacity="0.22"/>
+
+  <!-- Main illustration -->
+  <g filter="url(#softShadow_37)">
+    
+    <!-- Official happily ever after: golden wedding rings in velvet ring box + olive leaves + sparkles -->
+    <!-- Soft golden glow behind -->
+    <circle cx="250" cy="222" r="108" fill="#F7DF9E" opacity="0.28"/>
+
+    <!-- Open velvet ring box lid -->
+    <path d="M150 226 L150 142 C150 116, 174 102, 250 102 C326 102, 350 116, 350 142 L350 226 Z"
+      fill="url(#terracotta_37)" stroke="#704436" stroke-width="2.8"/>
+    <path d="M166 220 L166 148 C166 130, 184 118, 250 118 C316 118, 334 130, 334 148 L334 220 Z"
+      fill="#FBF5EC" stroke="#D2BFA9" stroke-width="2"/>
+
+    <!-- Ring box base -->
+    <path d="M138 226 L362 226 L348 344 C346 356, 336 364, 322 364 L178 364 C164 364, 154 356, 152 344 Z"
+      fill="url(#terracotta_37)" stroke="#704436" stroke-width="2.8" stroke-linejoin="round"/>
+    <ellipse cx="250" cy="242" rx="94" ry="26" fill="#F5EBDD" stroke="#CCB8A2" stroke-width="2"/>
+    <!-- Cushion slit -->
+    <line x1="186" y1="244" x2="314" y2="244" stroke="#B69E88" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Two intertwined gleaming golden wedding rings -->
+    <circle cx="228" cy="214" r="34" fill="none" stroke="url(#gold_37)" stroke-width="11"/>
+    <circle cx="228" cy="214" r="34" fill="none" stroke="#FFF4CE" stroke-width="2" opacity="0.7"/>
+    <circle cx="272" cy="218" r="32" fill="none" stroke="url(#gold_37)" stroke-width="10"/>
+    <!-- Solitaire diamond sparkle on right ring -->
+    <polygon points="272,174 284,186 272,196 260,186" fill="#FFFDF9" stroke="#A6B7C0" stroke-width="1.8"/>
+
+    <!-- Olive leaves & warm sparkles -->
+    <path d="M250 132 L254 142 L264 146 L254 150 L250 160 L246 150 L236 146 L246 142 Z" fill="#D4AE60"/>
+    <path d="M126 176 L130 184 L138 188 L130 192 L126 200 L122 192 L114 188 L122 184 Z" fill="#D4AE60" opacity="0.8"/>
+    <path d="M376 172 L380 180 L388 184 L380 188 L376 196 L372 188 L364 184 L372 180 Z" fill="#D4AE60" opacity="0.8"/>
+    <rect x="234" y="294" width="32" height="12" rx="5" fill="url(#gold_37)" stroke="#8A692C" stroke-width="1.6"/>
+  
+  </g>
+
+  <!-- Subtle paper texture overlay -->
+  <rect width="500" height="500" filter="url(#paperGrain_37)" pointer-events="none"/>
+</svg>

@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500" role="img" aria-label="Ilustração do presente 40">
+  <defs>
+    <radialGradient id="paperBg_40" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#FCFBF8"/>
+      <stop offset="70%" stop-color="#F7F4EE"/>
+      <stop offset="100%" stop-color="#EFECE3"/>
+    </radialGradient>
+    <radialGradient id="washA_40" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#EDE5DC" stop-opacity="0.62"/>
+      <stop offset="65%" stop-color="#EDE5DC" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#EDE5DC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="washB_40" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E3E8DE" stop-opacity="0.58"/>
+      <stop offset="65%" stop-color="#E3E8DE" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#E3E8DE" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="paperGrain_40" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.55  0 0 0 0 0.48  0 0 0 0 0.40  0 0 0 0.045 0"/>
+    </filter>
+    <filter id="softShadow_40" x="-15%" y="-15%" width="135%" height="135%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#5C493E" flood-opacity="0.14"/>
+    </filter>
+    <linearGradient id="terracotta_40" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CC937C"/>
+      <stop offset="55%" stop-color="#B37D68"/>
+      <stop offset="100%" stop-color="#92604E"/>
+    </linearGradient>
+    <linearGradient id="sage_40" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9BA882"/>
+      <stop offset="55%" stop-color="#7C8966"/>
+      <stop offset="100%" stop-color="#606B4E"/>
+    </linearGradient>
+    <linearGradient id="cream_40" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="60%" stop-color="#F2EAE0"/>
+      <stop offset="100%" stop-color="#DFD3C3"/>
+    </linearGradient>
+    <linearGradient id="wood_40" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#CCA278"/>
+      <stop offset="55%" stop-color="#A87A51"/>
+      <stop offset="100%" stop-color="#7E5736"/>
+    </linearGradient>
+    <linearGradient id="steel_40" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F1F3F4"/>
+      <stop offset="45%" stop-color="#C9CFD3"/>
+      <stop offset="80%" stop-color="#9BA3A9"/>
+      <stop offset="100%" stop-color="#7B8389"/>
+    </linearGradient>
+    <linearGradient id="charcoal_40" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#696868"/>
+      <stop offset="55%" stop-color="#474647"/>
+      <stop offset="100%" stop-color="#2E2D2E"/>
+    </linearGradient>
+    <linearGradient id="gold_40" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2DA9C"/>
+      <stop offset="50%" stop-color="#D4AE60"/>
+      <stop offset="100%" stop-color="#A8823B"/>
+    </linearGradient>
+    <linearGradient id="blush_40" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2CEC7"/>
+      <stop offset="55%" stop-color="#DFABA2"/>
+      <stop offset="100%" stop-color="#C3877D"/>
+    </linearGradient>
+    <linearGradient id="glass_40" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.82"/>
+      <stop offset="45%" stop-color="#DCEAEF" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#B5CED8" stop-opacity="0.62"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Textured watercolor paper base -->
+  <rect width="500" height="500" fill="url(#paperBg_40)"/>
+  <ellipse cx="220" cy="235" rx="185" ry="155" fill="url(#washA_40)"/>
+  <ellipse cx="295" cy="275" rx="170" ry="145" fill="url(#washB_40)"/>
+  
+    <!-- Delicate botanical olive sprigs framing the composition -->
+    <g opacity="0.72" transform="translate(56, 368) rotate(-28)">
+      <path d="M0 0 Q18 -26 42 -58" stroke="#6E7B58" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <ellipse cx="10" cy="-18" rx="10" ry="4.5" transform="rotate(-35 10 -18)" fill="#8B9972"/>
+      <ellipse cx="26" cy="-24" rx="10" ry="4.5" transform="rotate(25 26 -24)" fill="#7A8963"/>
+      <ellipse cx="22" cy="-42" rx="9" ry="4" transform="rotate(-30 22 -42)" fill="#9BA884"/>
+      <ellipse cx="38" cy="-46" rx="9" ry="4" transform="rotate(20 38 -46)" fill="#8B9972"/>
+      <ellipse cx="44" cy="-62" rx="8" ry="3.6" transform="rotate(-12 44 -62)" fill="#A5B28E"/>
+    </g>
+    <g opacity="0.68" transform="translate(444, 128) rotate(148)">
+      <path d="M0 0 Q16 -24 38 -52" stroke="#6E7B58" stroke-width="1.9" fill="none" stroke-linecap="round"/>
+      <ellipse cx="9" cy="-16" rx="9.5" ry="4.2" transform="rotate(-35 9 -16)" fill="#8B9972"/>
+      <ellipse cx="24" cy="-22" rx="9.5" ry="4.2" transform="rotate(25 24 -22)" fill="#7A8963"/>
+      <ellipse cx="20" cy="-38" rx="8.5" ry="3.8" transform="rotate(-30 20 -38)" fill="#9BA884"/>
+      <ellipse cx="35" cy="-42" rx="8.5" ry="3.8" transform="rotate(20 35 -42)" fill="#8B9972"/>
+      <ellipse cx="40" cy="-56" rx="7.5" ry="3.4" transform="rotate(-10 40 -56)" fill="#A5B28E"/>
+    </g>
+    <g opacity="0.38" fill="#C79E88">
+      <circle cx="102" cy="96" r="3.2"/>
+      <circle cx="114" cy="84" r="1.8"/>
+      <circle cx="404" cy="396" r="3.6"/>
+      <circle cx="388" cy="408" r="2"/>
+      <circle cx="422" cy="384" r="1.6"/>
+      <circle cx="88" cy="402" r="2.2"/>
+    </g>
+
+  <!-- Ground wash shadow -->
+  <ellipse cx="250" cy="392" rx="132" ry="20" fill="#B7A896" opacity="0.22"/>
+
+  <!-- Main illustration -->
+  <g filter="url(#softShadow_40)">
+    
+    <!-- Nested set of 3 modern non-stick frying pans with wooden handles -->
+    <!-- Top pan (smallest) -->
+    <g transform="translate(0, -68)">
+      <path d="M294 218 L408 198 C416 196, 418 212, 410 215 L296 234 Z" fill="url(#wood_40)" stroke="#634227" stroke-width="2.2"/>
+      <ellipse cx="212" cy="224" rx="92" ry="30" fill="url(#charcoal_40)" stroke="#2F2C2A" stroke-width="2.6"/>
+      <ellipse cx="212" cy="220" rx="78" ry="22" fill="#5A585A"/>
+    </g>
+
+    <!-- Middle pan (medium) -->
+    <g transform="translate(0, 12)">
+      <path d="M312 232 L428 212 C436 210, 438 226, 430 230 L314 248 Z" fill="url(#wood_40)" stroke="#634227" stroke-width="2.2"/>
+      <path d="M104 234 L112 262 C116 280, 162 292, 212 292 C262 292, 308 280, 312 262 L320 234 Z" fill="#3B3A3B" stroke="#282728" stroke-width="2.4"/>
+      <ellipse cx="212" cy="234" rx="108" ry="34" fill="url(#charcoal_40)" stroke="#2F2C2A" stroke-width="2.6"/>
+      <ellipse cx="212" cy="230" rx="92" ry="25" fill="#5A585A"/>
+    </g>
+
+    <!-- Bottom pan (largest) -->
+    <g transform="translate(0, 96)">
+      <path d="M328 236 L438 216 C446 214, 448 230, 440 234 L330 254 Z" fill="url(#wood_40)" stroke="#634227" stroke-width="2.2"/>
+      <path d="M88 236 L96 266 C100 286, 152 300, 212 300 C272 300, 324 286, 328 266 L336 236 Z" fill="#363536" stroke="#242324" stroke-width="2.4"/>
+      <ellipse cx="212" cy="236" rx="124" ry="38" fill="url(#charcoal_40)" stroke="#2F2C2A" stroke-width="2.8"/>
+      <ellipse cx="212" cy="232" rx="106" ry="28" fill="#5A585A"/>
+      <path d="M134 228 Q212 214 290 228" stroke="#7E7C7E" stroke-width="3" fill="none" opacity="0.6"/>
+    </g>
+  
+  </g>
+
+  <!-- Subtle paper texture overlay -->
+  <rect width="500" height="500" filter="url(#paperGrain_40)" pointer-events="none"/>
+</svg>
