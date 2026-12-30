@@ -47,14 +47,69 @@
 
 /* Navigation Header styling */
 .hero-header {
-  position: relative;
-  z-index: 10;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
   width: 100%;
-  max-width: 1200px;
   display: flex;
   justify-content: center;
   align-items: center;
   padding: 40px 20px;
+  background-color: transparent;
+  transition: background-color 0.35s ease, padding 0.35s ease, box-shadow 0.35s ease;
+}
+
+@media (min-width: 769px) {
+  .hero-header.is-scrolled {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    padding: 18px 20px;
+    background-color: #6a6b4b;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.16);
+    animation: navbarSlideDown 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .hero-header.is-scrolled .nav-link {
+    color: rgba(255, 255, 255, 0.88);
+  }
+
+  .hero-header.is-scrolled .nav-link:hover,
+  .hero-header.is-scrolled .nav-link.active {
+    color: #ffffff;
+    border-bottom-color: rgba(255, 255, 255, 0.7);
+  }
+
+  .hero-header.is-scrolled .dropdown-menu {
+    background: #5b5c3f;
+    border-color: rgba(255, 255, 255, 0.18);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
+  }
+
+  .hero-header.is-scrolled .dropdown-link {
+    color: rgba(255, 255, 255, 0.9);
+  }
+
+  .hero-header.is-scrolled .dropdown-link:hover,
+  .hero-header.is-scrolled .dropdown-link.active {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.12);
+  }
+}
+
+@keyframes navbarSlideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .desktop-nav {
@@ -167,7 +222,7 @@
   text-align: center;
   margin-top: auto;
   margin-bottom: auto;
-  padding: 0 20px;
+  padding: 96px 20px 0;
 }
 
 /* SVG Monogram styling */
@@ -412,8 +467,11 @@
   }
 
   .hero-header {
+    position: relative;
     justify-content: flex-end; /* Align hamburger to the right */
     padding: 20px 25px;
+    background-color: transparent;
+    box-shadow: none;
   }
 
   .hero-content {
@@ -472,7 +530,7 @@
   }
 
   .mobile-sub-menu.open {
-    max-height: 120px;
+    max-height: 180px;
     margin-top: 15px;
   }
 
